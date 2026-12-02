@@ -4,8 +4,6 @@ datum: 2026-11-13
 perex: Nevěřím na to, že člověk musí být neustále silný. Věřím ale, že se může naučit zvládat situace, o kterých si dříve myslel, že je nezvládne.
 ---
 
-Nevěřím na to, že člověk musí být neustále silný. Věřím ale, že se může naučit zvládat situace, o kterých si dříve myslel, že je nezvládne.
-
 Můj život nebyl úplně přímočarý. Několikrát mě postavil do situací, ve kterých jsem musela začínat znovu. Někdy fyzicky, jindy psychicky, profesně nebo osobně. Některé zkušenosti mě naučily bojovat, jiné zpomalit. A některé mi ukázaly, že ne všechno můžeme ovlivnit, i když bychom si to sebevíc přáli.
 
 Právě tyto zkušenosti postupně formovaly způsob, jakým dnes přemýšlím o lidech, jejich potenciálu, výkonu a schopnosti zvládat změny.
@@ -23,14 +21,6 @@ Ani jedna z těchto zkušeností ale neurčila, co v životě budu nebo nebudu s
 Věnovala jsem se americkému fotbalu. Před lety jsem zakládala ženský tým, v době, kdy americký fotbal rozhodně nebyl považovaný za sport, který by měly hrát ženy. Postupně jsem se vypracovala na pozici quarterbacka. Přestože jsem měla omezenou citlivost a hybnost ruky, dokázala jsem se dvakrát stát nejlepší quarterbackkou ženské ligy v České republice.
 
 Naučilo mě to jednu důležitou věc: naše omezení nemusí automaticky určovat hranice našeho potenciálu. Někdy jen potřebujeme najít jiný způsob, jak dosáhnout svého cíle.
-
-## Výkon není jen o vůli
-
-Sport mě naučil disciplíně, vytrvalosti a práci s výkonem. Zároveň mě naučil, že samotná vůle nestačí.
-
-Půl roku mě trápily opakované záněty ramen. Nakonec se ukázalo, že problém souvisí s přetížením zad. Následovala rehabilitace třikrát týdně po dobu šesti měsíců.
-
-Musela jsem změnit přístup k tréninku, pochopit souvislosti a začít pracovat s tělem jinak.
 
 ## Návrat po covidu
 
@@ -50,25 +40,9 @@ Současně jsem zastávala roli manažerky týmu, vedla přibližně třicetičl
 
 S týmem jsme se znovu dostali do finále a vyhráli ho. Já jsem se navíc stala nejlepší hráčkou roku v České republice.
 
-Zpětně si uvědomuji, že to nebyla jen zkušenost o fyzickém návratu po vážné nemoci. Byla to také zkušenost s vedením lidí, organizací, odpovědností a schopností zvládat několik náročných rolí současně.
-
-Právě tehdy jsem si ještě více uvědomila, jak důležité je rozumět nejen vlastnímu výkonu, ale také tomu, co všechno ho ovlivňuje.
-
-Dlouhodobě se proto věnuji studiu výživy, anatomie a fyzické přípravy. Absolvovala jsem kurz výživového poradenství a vedle fyzické přípravy se zajímám o mentální přípravu, psychologii a fungování lidské mysli. Zajímá mě, jak spolu souvisí tělo, psychika, naše návyky, způsob přemýšlení a schopnost podávat dlouhodobě udržitelný výkon.
+Právě tehdy jsem si ještě více uvědomila, jak důležité je rozumět nejen vlastnímu výkonu, ale také tomu, co všechno ho ovlivňuje. Zajímá mě, jak spolu souvisí tělo, psychika, naše návyky, způsob přemýšlení a schopnost podávat dlouhodobě udržitelný výkon.
 
 Pochopila jsem, že člověk není stroj, jehož výkon lze jednoduše zvyšovat tlakem. Stejně důležitá jako schopnost zabrat je totiž schopnost poznat, kdy zpomalit, porozumět tomu, co se v nás odehrává, a dopřát si prostor na regeneraci.
-
-## Odolnost se buduje i mimo sportovní hřiště
-
-Životní výzvy se samozřejmě neodehrávaly jen na fyzické úrovni.
-
-Mám za sebou také vztahy, ve kterých se objevovalo psychické násilí, manipulace, žárlivost a vyhrožování. Na základní i střední škole jsem zažila sexuální obtěžování.
-
-To všechno ovlivňuje způsob, jakým člověk vnímá sám sebe, své hranice a vztahy s ostatními.
-
-Učila jsem se rozpoznávat, co je a není v pořádku, kde jsou moje hranice a jak důležité je neztratit sama sebe ve snaze vyhovět druhým.
-
-Dnes vnímám schopnost nastavit si vlastní hranice jako jednu ze základních podmínek dlouhodobě zdravého fungování.
 
 ## Když se musíš naučit začínat úplně znovu
 
@@ -96,8 +70,6 @@ Zároveň jsem si prošla vyhořením. Vlastně jsem se k němu dostala dvakrát
 
 Půl roku jsem neměla chuť vrátit se do práce. Ale i z tohoto období nakonec vzniklo něco nového. Napsala jsem knihu pro děti.
 
-Znovu jsem si ověřila, že někdy potřebujeme ztratit dosavadní směr, abychom měli prostor objevit jiný.
-
 Dnes znovu skládám svůj život. Ne podle toho, jak vypadal dříve, ani podle toho, jak jsem si představovala, že bude vypadat. Učím se přijímat novou realitu, hledat vlastní směr a budovat novou představu o sobě i své budoucnosti.
 
 ## I člověk, který pomáhá ostatním, potřebuje někoho, kdo hlídá jeho
@@ -120,23 +92,7 @@ Nestačí vědět, jak pracovat se stresem. Potřebujeme také poznat, kdy konkr
 
 A především potřebujeme prostředí, ve kterém nemusíme všechno zvládat sami.
 
-## Proč to všechno souvisí s mojí dnešní prací
-
-Dnes se chci věnovat především lidem, kteří stojí před zásadní životní nebo profesní změnou.
-
-Majitelům a majitelkám firem, kteří potřebují změnit způsob fungování své společnosti. Lidem, kteří vedou týmy, nesou odpovědnost za ostatní a často nemají prostor zastavit se a přemýšlet o tom, jak celou situaci zvládají sami.
-
-A také lidem, kteří se ocitli na životní křižovatce a potřebují najít nový směr.
-
-Věřím, že nás čeká období mimořádně rychlých změn. Umělá inteligence promění nejen způsob, jakým pracujeme, ale také role lidí, fungování týmů a samotnou podstatu některých profesí.
-
-Technologie bude důležitá. Ale stejně důležití budou lidé, kteří se s touto změnou budou muset vyrovnat.
-
-Jejich schopnost učit se, opouštět zažité způsoby myšlení, přijímat nejistotu, pracovat se stresem a přebírat odpovědnost za vlastní rozhodnutí.
-
-Právě tady vidím svoji roli.
-
-Nechci lidem říkat, jak mají žít nebo co mají dělat. Chci jim pomáhat hledat vlastní cestu, rozpoznat jejich potenciál, pochopit souvislosti a najít způsob, jak změnu zvládnout.
+## Co si z toho odnáším
 
 Moje zkušenosti mě naučily, že transformace není jen o tom, co musíme změnit navenek. Je především o tom, co se odehrává uvnitř člověka.
 
@@ -145,3 +101,5 @@ A že skutečná síla nespočívá v tom, že nikdy nespadneme.
 **Spočívá hlavně v tom, že se dokážeme znovu postavit, pochopit, co se stalo a najít nový způsob, jak pokračovat.**
 
 A někdy je nutnost začít znovu tou největší příležitostí, kterou dostaneme.
+
+*Tohle byla osobní část mého příběhu. O tom, co mě naučila práce v malých firmách a týmech, píšu v navazujícím článku [Kdo podrží toho, kdo drží firmu](/blog/kdo-podrzi-toho-kdo-drzi-firmu/).*

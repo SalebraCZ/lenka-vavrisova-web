@@ -5,8 +5,9 @@ import { read } from './helpers.js';
 
 const SRC = 'src="/blog/techmeetup-ostrava.jpg"';
 
-test('obrázek článku je v článku, na blogu i na úvodu', () => {
-  for (const page of ['_site/blog/kdyz-ai-prestane-zrychlovat-praci/index.html', '_site/blog/index.html', '_site/index.html']) {
+// Úvod ukazuje jen 4 nejnovější články, proto se obrázek na úvodu nekontroluje.
+test('obrázek článku je v článku i na blogu', () => {
+  for (const page of ['_site/blog/kdyz-ai-prestane-zrychlovat-praci/index.html', '_site/blog/index.html']) {
     assert.ok(read(page).includes(SRC), page);
   }
 });

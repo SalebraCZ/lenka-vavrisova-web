@@ -9,7 +9,7 @@ test('úvod: pořadí sekcí a obsah', () => {
   const nabidky = h.split('id="nabidky"')[1];
   assert.ok(isAscending(positions(nabidky, ['href="/koucink/"', 'href="/provazeni/"', 'href="/workshop/"'])), 'pořadí nabídek: koučink, provázení, workshop');
   assert.ok(nabidky.includes('<a class="offer main" href="/koucink/"'), 'hlavní nabídka je koučink');
-  assert.ok(h.includes('href="/blog/kdyz-ai-prestane-zrychlovat-praci/"'));
+  assert.match(h.split('id="clanky"')[1], /href="\/blog\/[a-z0-9-]+\/"/, 'úvod odkazuje na články z blogu');
 });
 
 test('Poznáváte se? má 8 otázek majitele', () => {
