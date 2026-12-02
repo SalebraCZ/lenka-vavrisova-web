@@ -1,6 +1,6 @@
 ---
 nazev: Kdo podrží toho, kdo drží firmu. Co mě práce v malých firmách naučila o majitelích, lidech a nejistotě
-datum: 2026-12-02
+datum: 2026-11-25
 perex: S kým jste naposledy probírali rozhodnutí, které nemůžete říct nikomu ve firmě? Jestli vám odpověď chvíli trvá, tenhle článek je pro vás.
 ---
 
