@@ -25,7 +25,11 @@
   {% set menu = [
     ["/provazeni/", "Provázení"],
     ["/workshop/", "Workshop"],
-    ["/koucink/", "Koučink"],
+    ["/koucink/", "Koučink", [
+      ["/koucink/#majitele", "Majitelky a majitelé firem"],
+      ["/koucink/#sportovci", "Sportovci"],
+      ["/koucink/#jednotlivci", "Jednotlivci"]
+    ]],
     ["/profil/", "Profil"],
     ["/akce/", "Kde se potkáme"],
     ["/blog/", "Blog"],
@@ -35,12 +39,12 @@
     <div class="wrap">
       <a class="logo" href="/">{{ site.nazev }}</a>
       <nav class="menu" aria-label="Hlavní navigace">
-        {% for item in menu %}<a href="{{ item[0] }}"{% if page.url == item[0] %} aria-current="page"{% endif %}>{{ item[1] }}</a>{% endfor %}
+        {% for item in menu %}{% if item[2] %}<div class="menu-dd"><a href="{{ item[0] }}"{% if page.url == item[0] %} aria-current="page"{% endif %}>{{ item[1] }} <span aria-hidden="true">▾</span></a><div class="submenu"><div class="submenu-in">{% for sub in item[2] %}<a href="{{ sub[0] }}">{{ sub[1] }}</a>{% endfor %}</div></div></div>{% else %}<a href="{{ item[0] }}"{% if page.url == item[0] %} aria-current="page"{% endif %}>{{ item[1] }}</a>{% endif %}{% endfor %}
       </nav>
       <details class="menu-mobile">
         <summary>Menu</summary>
         <nav aria-label="Navigace na mobilu">
-          {% for item in menu %}<a href="{{ item[0] }}">{{ item[1] }}</a>{% endfor %}
+          {% for item in menu %}<a href="{{ item[0] }}">{{ item[1] }}</a>{% for sub in item[2] %}<a class="sub" href="{{ sub[0] }}">{{ sub[1] }}</a>{% endfor %}{% endfor %}
         </nav>
       </details>
     </div>

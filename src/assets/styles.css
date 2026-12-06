@@ -212,6 +212,15 @@
 .menu-mobile summary::-webkit-details-marker{display:none}
 .menu-mobile nav{position:absolute;right:0;top:calc(100% + 8px);z-index:10;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;flex-direction:column;min-width:200px}
 .menu-mobile nav a{text-decoration:none;padding:10px 12px;color:var(--ink)}
+.menu-mobile nav a.sub{padding:6px 12px 6px 28px;font-size:14px;color:var(--muted)}
+.menu{align-items:center}
+.menu-dd{position:relative}
+.menu-dd > a span{font-size:11px}
+.menu-dd .submenu{display:none;position:absolute;left:-12px;top:100%;padding-top:10px;z-index:10}
+.menu-dd:hover .submenu,.menu-dd:focus-within .submenu{display:block}
+.menu-dd .submenu-in{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px;display:flex;flex-direction:column;min-width:230px}
+.menu-dd .submenu-in a{padding:8px 12px;color:var(--ink);white-space:nowrap}
+.menu-dd .submenu-in a:hover{color:var(--accent)}
 .contact a{color:inherit}
 .contact .btn{color:#fff}
 table.rozsah{border-collapse:collapse;margin:28px 0;width:100%;max-width:640px;font-size:16px}
