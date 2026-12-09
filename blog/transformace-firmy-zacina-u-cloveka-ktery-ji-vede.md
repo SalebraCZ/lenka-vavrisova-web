@@ -29,6 +29,7 @@ Nechci vám jen doporučit, co máte změnit, ani předat další sadu procesů 
 
 - hledat vlastní odpovědi,
 - zpracovat nejistotu,
+- včas si všimnout, že už je toho na vás moc, a ubrat,
 - zpochybňovat zažité vzorce,
 - postupně měnit, jak přemýšlíte, jednáte a jak vnímáte sami sebe ve své roli.
 
