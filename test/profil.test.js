@@ -16,7 +16,7 @@ test('pořadí částí profilu', () => {
 
 test('text O mně v první osobě a podtitul', () => {
   const html = h();
-  assert.ok(html.includes('Rozvíjím potenciál lidí a pomáhám jim měnit způsob, jakým fungují firmy i sami v sobě.'));
+  assert.ok(html.includes('Rozvíjím hodnotu lidí a pomáhám jim měnit způsob, jakým fungují firmy i sami v sobě.'));
   assert.ok(html.includes('Přirozeně propojuji lidi, systémy a změnu.'));
   assert.ok(html.includes('Protože když se mění lidé, může se skutečně změnit i způsob, jakým fungují firmy.'));
 });

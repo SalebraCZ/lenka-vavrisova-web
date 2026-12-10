@@ -1,12 +1,12 @@
 ---
-nazev: Znovu se postavit na nohy. Co mě život naučil o odolnosti, změně a lidském potenciálu
+nazev: Znovu se postavit na nohy. Co mě život naučil o odolnosti, změně a lidské hodnotě
 datum: 2026-11-13
 perex: Nevěřím na to, že člověk musí být neustále silný. Věřím ale, že se může naučit zvládat situace, o kterých si dříve myslel, že je nezvládne.
 ---
 
 Můj život nebyl úplně přímočarý. Několikrát mě postavil do situací, ve kterých jsem musela začínat znovu. Někdy fyzicky, jindy psychicky, profesně nebo osobně. Některé zkušenosti mě naučily bojovat, jiné zpomalit. A některé mi ukázaly, že ne všechno můžeme ovlivnit, i když bychom si to sebevíc přáli.
 
-Právě tyto zkušenosti postupně formovaly způsob, jakým dnes přemýšlím o lidech, jejich potenciálu, výkonu a schopnosti zvládat změny.
+Právě tyto zkušenosti postupně formovaly způsob, jakým dnes přemýšlím o lidech, jejich hodnotě, výkonu a schopnosti zvládat změny.
 
 ## Když tělo řekne, že některé věci budou jinak
 
@@ -20,7 +20,7 @@ Ani jedna z těchto zkušeností ale neurčila, co v životě budu nebo nebudu s
 
 Věnovala jsem se americkému fotbalu. Před lety jsem zakládala ženský tým, v době, kdy americký fotbal rozhodně nebyl považovaný za sport, který by měly hrát ženy. Postupně jsem se vypracovala na pozici quarterbacka. Přestože jsem měla omezenou citlivost a hybnost ruky, dokázala jsem se dvakrát stát nejlepší quarterbackkou ženské ligy v České republice.
 
-Naučilo mě to jednu důležitou věc: naše omezení nemusí automaticky určovat hranice našeho potenciálu. Někdy jen potřebujeme najít jiný způsob, jak dosáhnout svého cíle.
+Naučilo mě to jednu důležitou věc: naše omezení nemusí automaticky určovat hranice naší hodnoty. Někdy jen potřebujeme najít jiný způsob, jak dosáhnout svého cíle.
 
 ## Návrat po covidu
 

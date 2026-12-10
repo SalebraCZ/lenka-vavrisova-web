@@ -33,7 +33,7 @@ Nechci vám jen doporučit, co máte změnit, ani předat další sadu procesů 
 - zpochybňovat zažité vzorce,
 - postupně měnit, jak přemýšlíte, jednáte a jak vnímáte sami sebe ve své roli.
 
-Současně vám chci pomoci provést změnou celou firmu. Nestačí, když se změní jen majitel nebo majitelka. Potřebujete tým, který rozumí novému směru, dokáže převzít odpovědnost a má prostor rozvíjet svůj potenciál.
+Současně vám chci pomoci provést změnou celou firmu. Nestačí, když se změní jen majitel nebo majitelka. Potřebujete tým, který rozumí novému směru, dokáže převzít odpovědnost a má prostor rozvíjet svou hodnotu.
 
 Věřím, že firma může fungovat jinak. Nemusí být závislá na tom, že o všem neustále rozhodujete vy. Může být prostředím, kde lidé samostatně přemýšlejí, spolupracují, rozhodují se a společně vytvářejí výsledky.
 
